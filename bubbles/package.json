@@ -1,0 +1,13 @@
+{
+  "name": "bubbles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bubbles: the ultimate sparkling water. Static Cloudflare site.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.11.1"
+  }
+}
